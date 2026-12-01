@@ -4,6 +4,6 @@ A simple, mobile-first Rock Paper Scissors move picker. Choose **Move** or **Num
 
 No dependencies or build step—just open `index.html`.
 
-## GitHub Pages
+## GitHub Pages / Demo
 
-<link>
+[-Test Here-](https://alr11118.github.io/randomrps/)

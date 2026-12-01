@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#090d18">
+    <meta name="description" content="A quick, no-fuss Rock Paper Scissors randomizer.">
+    <title>RPS Randomizer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="brand-mark" aria-hidden="true">✳</div>
+        <div class="brand-copy">
+          <h1>RPS RANDOMIZER</h1>
+          <p>ONE TAP. ONE MOVE.</p>
+        </div>
+      </header>
+
+      <main class="app-main">
+        <section class="mode-section" aria-label="Display settings">
+          <div class="mode-switch" role="group" aria-label="Result display mode">
+            <button class="mode-button" type="button" data-mode="move" aria-pressed="true">
+              <span class="mode-icon" aria-hidden="true">✳</span>
+              Move
+            </button>
+            <button class="mode-button" type="button" data-mode="number" aria-pressed="false">
+              <span class="mode-icon mode-number-icon" aria-hidden="true">123</span>
+              Number
+            </button>
+          </div>
+          <button class="repeat-toggle" type="button" aria-pressed="true" aria-label="Avoid repeating the previous move">
+            <span class="toggle-track" aria-hidden="true"><span></span></span>
+            <span>Avoid repeats</span>
+          </button>
+        </section>
+
+        <section class="result-card" aria-label="Random result">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="result-content" id="result-content">
+            <p class="result-eyebrow" id="result-eyebrow">YOUR NEXT MOVE</p>
+            <div class="result-display" id="result-display" role="status" aria-live="polite" aria-atomic="true">
+              <div class="result-placeholder" id="result-placeholder">
+                <span class="placeholder-dash" aria-hidden="true">—</span>
+                <span class="placeholder-caption">TAP GENERATE TO START</span>
+              </div>
+              <div class="move-result" id="move-result" hidden>
+                <span class="result-emoji" id="result-emoji" aria-hidden="true"></span>
+                <span class="result-name" id="move-name"></span>
+              </div>
+              <div class="number-result" id="number-result" hidden>
+                <span class="result-number" id="result-number"></span>
+                <span class="result-name" id="number-name"></span>
+              </div>
+            </div>
+          </div>
+          <span class="card-corner corner-top" aria-hidden="true"></span>
+          <span class="card-corner corner-bottom" aria-hidden="true"></span>
+        </section>
+
+        <button class="generate-button" id="generate-button" type="button">
+          <span>GENERATE</span>
+          <span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+      </main>
+
+      <footer class="app-footer">
+        <span class="footer-dot" aria-hidden="true"></span>
+        <span>SPACE / ENTER TO GENERATE</span>
+      </footer>
+    </div>
+  </body>
+</html>
